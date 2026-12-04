@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>12happy</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon-32.png" alt="" width="20" height="20">
+    <strong>12happy</strong>
+  </header>
+
+  <p id="host" class="host"></p>
+  <p id="headline" class="headline" role="status"></p>
+  <p id="note" class="note" hidden></p>
+  <ul id="lines" class="lines"></ul>
+
+  <p id="monitored" class="monitored" hidden></p>
+  <p id="message" class="message" hidden></p>
+
+  <div class="actions">
+    <button id="add" type="button" hidden>Add to 12happy</button>
+    <a id="signup" class="button" href="#" target="_blank" rel="noopener" hidden>Create a free account</a>
+  </div>
+
+  <p id="scope" class="note">Checks this site's https address only. Sites that answer only on http or on another port are not covered.</p>
+
+  <footer>
+    <a id="options" href="options.html">API key</a>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

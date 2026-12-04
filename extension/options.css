@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; --muted: #6b7280; }
+@media (prefers-color-scheme: dark) { :root { --muted: #9ca3af; } }
+
+body { margin: 0; font: 15px/1.5 system-ui, sans-serif; }
+main { max-width: 520px; margin: 32px auto; padding: 0 20px; }
+h1 { font-size: 20px; }
+form { display: grid; gap: 8px; margin: 18px 0; }
+input, select { padding: 8px; font: inherit; }
+button { justify-self: start; padding: 8px 14px; border: 0; border-radius: 6px; background: #2563eb; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+#remove { background: transparent; color: #b42318; border: 1px solid currentColor; }
+#choose { display: grid; gap: 6px; margin: 12px 0; }
+.fine { color: var(--muted); font-size: 13px; margin-top: 24px; }
+[hidden] { display: none !important; }
