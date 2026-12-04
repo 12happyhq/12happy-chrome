@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>12happy: options</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1>12happy API key</h1>
+    <p>
+      Optional. With a key, the popup can add the site you are on to 12happy, and tells you
+      when it is already there. Without one, it still checks the site, and offers a free account.
+    </p>
+    <p>
+      Make a key in the 12happy console with <strong>For the browser extension</strong>. It can
+      read your organization and monitors and add monitors, so use a key just for this extension
+      and revoke it when you remove the extension.
+    </p>
+
+    <form id="form" autocomplete="off">
+      <label for="key">API key</label>
+      <input id="key" type="password" spellcheck="false" autocomplete="off" required>
+      <button type="submit">Save key</button>
+    </form>
+
+    <p id="saved" hidden>A key is saved. It is shown here only as dots, and is kept on this computer.</p>
+
+    <div id="choose" hidden>
+      <label for="org">Add monitors to</label>
+      <select id="org"></select>
+    </div>
+
+    <p id="message" role="status" hidden></p>
+
+    <button id="remove" type="button" hidden>Remove key</button>
+
+    <p class="fine">
+      The key is stored in this browser, on this computer only. It is not synced to your Google
+      account, and it is sent only to be.12hpy.com. <a href="https://12hpy.com/privacy#chrome-extension" target="_blank" rel="noopener">Privacy</a>
+    </p>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>
