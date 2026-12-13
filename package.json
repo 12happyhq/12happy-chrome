@@ -1,6 +1,6 @@
 {
   "name": "12happy-chrome",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "The 12happy Chrome extension: is this site down, and add it to 12happy.",
   "private": true,
   "license": "MIT",
