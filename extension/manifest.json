@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "12happy: is this site down?",
-  "version": "1.0.0",
-  "description": "Check the site you are on from three locations, and add it to 12happy.",
+  "name": "Is It Down? Website Down Checker from 3 Locations – 12happy",
+  "version": "1.0.1",
+  "description": "Down for everyone or just you? Check the site on your tab from New York, Amsterdam and Tel Aviv, then add it to 12happy for alerts.",
   "permissions": ["activeTab", "storage"],
   "host_permissions": ["https://be.12hpy.com/*"],
   "action": {

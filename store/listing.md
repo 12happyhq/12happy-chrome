@@ -6,9 +6,9 @@ here is submitted by the code or by CI.
 
 ## Item
 
-- **Name** (manifest): 12happy: is this site down?
+- **Name** (manifest, since 1.0.1): Is It Down? Website Down Checker from 3 Locations – 12happy
 - **Summary** (manifest `description`, 132 characters at most):
-  Check the site you are on from three locations, and add it to 12happy.
+  Down for everyone or just you? Check the site on your tab from New York, Amsterdam and Tel Aviv, then add it to 12happy for alerts.
 - **Category**: Developer Tools
 - **Language**: English
 
