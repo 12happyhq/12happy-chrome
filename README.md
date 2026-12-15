@@ -1,5 +1,7 @@
 # 12happy for Chrome
 
+<a href="https://www.producthunt.com/posts/12happy?utm_source=badge-featured&utm_medium=badge&ref=github-readme" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1359880&theme=light" alt="12happy - Featured on Product Hunt" width="250" height="54" /></a>
+
 Is this site down? Click the icon: the extension checks the site on your current tab from three
 locations (New York, Amsterdam, Tel Aviv) and tells you what each one saw. If you add a 12happy
 API key, it can also add the site to 12happy, and says "Already monitored" when it is there.
