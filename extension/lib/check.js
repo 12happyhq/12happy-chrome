@@ -2,6 +2,8 @@
 // and stop at 20 seconds. Pure logic: the clock, the pause and the memory come in as
 // arguments, so the tests run it without a browser or a network.
 
+import { STORE } from './store.js';
+
 export const POLL_MS = 1000;
 export const GIVE_UP_MS = 20_000;
 /** A repeat of the same hostname inside this is not asked again (the API reuses it for 90 s too). */
@@ -14,7 +16,8 @@ export function signupUrl(start) {
   const url = new URL(SIGNUP_URL);
   url.searchParams.set('claim', start.claim_token);
   url.searchParams.set('preview', start.id);
-  url.searchParams.set('utm_source', 'chrome-extension');
+  url.searchParams.set('utm_source', STORE);
+  if (STORE !== 'chrome-extension') url.searchParams.set('utm_campaign', 'world-stores');
   url.searchParams.set('utm_medium', 'listing');
   return url.toString();
 }
