@@ -2,11 +2,14 @@
 // the timeout and the mapping of errors to a sentence. Nothing here logs, and the
 // key goes only in the Authorization header: never in a URL, a message or an error.
 import { hostOfTarget } from './host.js';
+import { STORE } from './store.js';
 import { retryLine } from './verdict.js';
 
 export const API_BASE = 'https://be.12hpy.com';
 export const CLIENT_HEADER = 'X-12happy-Client';
 const TIMEOUT_MS = 10_000;
+// The API knows our extension by this prefix, whatever the browser; the store follows it.
+const suffix = STORE === 'chrome-extension' ? '' : ` (${STORE})`;
 
 /** kind: rate | auth | refused | network | server. `message` is a sentence for a person. */
 export class ApiError extends Error {
@@ -29,7 +32,7 @@ const scrub = (text, key) => {
  */
 export function createApi({ fetch, version, base = API_BASE }) {
   async function request(method, path, { body, key } = {}) {
-    const headers = { Accept: 'application/json', [CLIENT_HEADER]: `chrome-extension/${version}` };
+    const headers = { Accept: 'application/json', [CLIENT_HEADER]: `chrome-extension/${version}${suffix}` };
     if (body !== undefined) headers['Content-Type'] = 'application/json';
     if (key) headers.Authorization = `Bearer ${key}`;
 

@@ -1,5 +1,5 @@
 // The API key and the organization it adds to. Kept in chrome.storage.local: on this
-// computer only, never in storage that syncs to a Google account, and never anywhere
+// computer only, never in storage that syncs to an account, and never anywhere
 // but the Authorization header of a request to 12happy (see api.js).
 import { ApiError } from './api.js';
 

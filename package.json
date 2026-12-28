@@ -1,6 +1,6 @@
 {
   "name": "12happy-chrome",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "The 12happy Chrome extension: is this site down, and add it to 12happy.",
   "private": true,
   "license": "MIT",
@@ -10,6 +10,7 @@
   },
   "scripts": {
     "test": "node --test \"test/*.test.js\"",
-    "pack": "git archive --format=zip --output=12happy-chrome.zip HEAD:extension"
+    "pack": "git archive --format=zip --output=12happy-chrome.zip HEAD:extension",
+    "build": "node scripts/build.mjs"
   }
 }

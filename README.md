@@ -1,4 +1,4 @@
-# 12happy for Chrome
+# 12happy for Chrome, Edge and Firefox
 
 <a href="https://www.producthunt.com/posts/12happy?utm_source=badge-featured&utm_medium=badge&ref=github-readme" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1359880&theme=light" alt="12happy - Featured on Product Hunt" width="250" height="54" /></a>
 
@@ -29,7 +29,8 @@ Nothing, until you click the icon. Then:
   `localhost`, IP addresses, single-word names) are refused with a sentence and no request.
 - **With a key**: the key, in the `Authorization` header to `be.12hpy.com` only, and, when you
   click Add to 12happy, `https://hostname/` as the monitor's address.
-- Every request carries `X-12happy-Client: chrome-extension/<version>`. A browser does not let an
+- Every request carries `X-12happy-Client: chrome-extension/<version>`, followed in the other stores
+  by the store's name, such as `(firefox-addons)`. A browser does not let an
   extension set its User-Agent, so 12happy counts the extension by this header.
 
 Full wording: <https://12hpy.com/privacy#chrome-extension>.
@@ -39,7 +40,7 @@ Full wording: <https://12hpy.com/privacy#chrome-extension>.
 Optional. Make one in the 12happy console with **For the browser extension** (it can read your
 organization and monitors, and add monitors). Paste it once on the options page (right-click the
 icon, Options). It is kept in `chrome.storage.local`, so it stays on this computer and does not
-sync to your Google account, and the page shows dots, never the key again.
+sync to any account, and the page shows dots, never the key again.
 
 A key that can add monitors can also change them. Make a key just for the extension, and revoke it
 in the console when you remove the extension. **Remove key** on the options page deletes it here.
@@ -72,6 +73,18 @@ zip is exactly what is committed: commit first. Bump the version in `extension/m
 `package.json` together (a test checks they match). Uploading the zip to the Chrome Web Store is
 done by the 12happy account owner; the listing text, the permission justifications and the privacy
 answers are in `store/`.
+
+## The other stores
+
+```
+npm run build
+```
+
+This makes `dist/12happy-<store>-<version>.zip` for Firefox, Edge, Opera and Naver Whale from the same
+`extension` folder. Two things differ, and a test checks that nothing else does: the store's name in
+`lib/store.js` (it is the `utm_source` of the sign-up link), and for Firefox the manifest, which needs
+an id, `options_ui`, a shorter name and a statement of what a click sends. Listing texts:
+`store/firefox.md` and `store/edge.md`.
 
 ## Limits
 
