@@ -36,7 +36,7 @@ The code is open: https://github.com/12happyhq/12happy-chrome
 No account is needed to test: open any public website and click the toolbar icon. The popup shows the result in a few seconds.
 
 - activeTab: the hostname of the tab the user clicked on. There are no content scripts and no background page.
-- storage: the optional API key with the names of the organizations it can see (storage.local, never synced), and recent results (storage.session): a repeat within 90 seconds is not checked again, and they are gone when the browser closes.
+- storage: the optional API key with the names and IDs of the organizations it can see (storage.local, never synced), and recent results (storage.session): a repeat within 90 seconds is not checked again, and they are gone when the browser closes.
 - https://be.12hpy.com/*: our API, the only server it talks to. With a key, the click also looks the hostname up among that account's monitors.
 - data_collection_permissions: browsingActivity is that hostname, sent on the click because the check is the add-on's one function. authenticationInfo is optional, for the API key, only if the user pastes one.
 - There is no remote code. The package is the repository's `extension` folder, copied as it is, except for the store's name in lib/store.js and the manifest (scripts/build.mjs). Nothing is minified or bundled.
@@ -46,7 +46,7 @@ No account is needed to test: open any public website and click the toolbar icon
 
 When you click the icon, the 12happy add-on sends the hostname of the tab you are on (for example example.com, without the path, the query, the port or any sign-in details) to the 12happy API at be.12hpy.com, which checks that site. We keep the check for 2 days, without your IP address. Your IP address reaches us as with any web request, and we use it only to limit how many checks one connection can run. "Create a free account" opens our sign-up page with that check, so the site can become your first monitor.
 
-If you add an API key, it is kept in this browser on your computer and sent only to be.12hpy.com. When you save it, the add-on asks which organizations it can see and keeps their names next to it. After that, each click also looks the hostname up among your monitors, and "Add to 12happy" sends the address to add. "Remove key" on the options page deletes the key and the names, and so does removing the add-on.
+If you add an API key, it is kept in this browser on your computer and sent only to be.12hpy.com. When you save it, the add-on asks which organizations it can see and keeps their names and IDs next to it. After that, each click also looks the hostname up among your monitors, and "Add to 12happy" sends the address to add. "Remove key" on the options page deletes the key and those names, and so does removing the add-on.
 
 Recent results stay in the browser until you close it, so that a repeat within 90 seconds is not checked again.
 

@@ -34,7 +34,7 @@ It checks https addresses only. A site that answers only on http, or on another 
 
 - **Single purpose**: Check whether the site on the current tab is up, and add it to the user's 12happy monitoring account.
 - **activeTab**: gives the address of the tab the user clicked the icon on, only at that click. Its hostname is what gets checked.
-- **storage**: keeps the optional API key, with the names of the organizations it can see, on this computer; and recent results until the browser closes, so a repeat within 90 seconds is not checked again.
+- **storage**: keeps the optional API key, with the names and IDs of the organizations it can see, on this computer; and recent results until the browser closes, so a repeat within 90 seconds is not checked again.
 - **https://be.12hpy.com/***: the 12happy API, the only server the extension talks to: the check and, with a key, looking the site up among the user's monitors and adding it.
 - **Remote code**: No.
 - **Data**: web history (the hostname only, on a click); authentication information (the API key, only if the user pastes one).
